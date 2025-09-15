@@ -136,9 +136,9 @@ Project Aegis isn’t just a hackathon demo—it’s a blueprint for tomorrow’
 
 ## 👨‍💻 Team
 
-- **[Your Name]** – Full Stack / ML – [GitHub/LinkedIn]
-- **[Teammate 2]** – Role – [Link]
-- **[Teammate 3]** – Role – [Link]
+- **INDHU** – Full Stack / ML  
+- **HARINI** – Full Stack / ML 
+
 
 ---
 
